@@ -1,0 +1,1 @@
+Soon!! Idk why you would want a wiki for this meme project, but anyways
